@@ -1,0 +1,6 @@
+parking_lot
+*.o
+*.out
+*.exe
+.vscode/
+.DS_Store
